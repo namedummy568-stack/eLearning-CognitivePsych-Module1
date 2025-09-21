@@ -1,0 +1,1 @@
+This repository holds content and feedback for the Introduction to Cognitive Psychology eLearning module.
